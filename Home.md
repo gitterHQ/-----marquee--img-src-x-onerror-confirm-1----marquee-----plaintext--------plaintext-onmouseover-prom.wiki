@@ -1,1 +1,1 @@
-Welcome to the plan text
+Welcome to the plain text
